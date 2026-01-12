@@ -1,92 +1,38 @@
-<p align="center">
-  <a href="https://github.com/trimstray/the-book-of-secret-knowledge">
-    <img src="https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/static/img/the-book-of-secret-knowledge-preview.png" alt="Master">
-  </a>
-</p>
+# The Book of Cybersecurity Knowledge
 
-<p align="center">"<i>Knowledge is powerful, be careful how you use it!</i>"</p>
+A curated cybersecurity knowledge base featuring guides, cheatsheets, tools, blogs, and practical resources for learners and professionals.
 
-<h4 align="center">A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools, and more.</h4>
+This repository brings together **high-quality, open-source cybersecurity resources** in one place to help students, ethical hackers, bug bounty hunters, system administrators, and security enthusiasts learn effectively.
 
-<br>
+---
 
-<p align="center">
-  <a href="https://github.com/trimstray/the-book-of-secret-knowledge/pulls">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?longCache=true" alt="Pull Requests">
-  </a>
-  <a href="LICENSE.md">
-    <img src="https://img.shields.io/badge/License-MIT-lightgrey.svg?longCache=true" alt="MIT License">
-  </a>
-</p>
+## 📘 What Is This Repository?
 
-<br>
+This project is a **learning-focused collection** of cybersecurity knowledge gathered from trusted open-source resources and industry references.
 
-****
+It is designed to:
+- Simplify cybersecurity learning
+- Provide quick reference materials
+- Help beginners and professionals level up their skills
+- Promote ethical and responsible security practices
 
-## :notebook_with_decorative_cover: &nbsp;What is it?
+This repository does **not claim ownership** of original works and exists purely for **educational and community benefit**.
 
-This repository is a collection of various materials and tools that I use every day in my work. It contains a lot of useful information gathered in one piece. It is an invaluable source of knowledge for me that I often look back on.
+---
 
-## :restroom: &nbsp;For whom?
+## 🎯 Who Is This For?
 
-For everyone, really. Here everyone can find their favourite tastes. But to be perfectly honest, it is aimed towards System and Network administrators, DevOps, Pentesters, and Security Researchers.
+This repository is useful for:
+- Cybersecurity students
+- Ethical hackers & bug bounty hunters
+- Network & system administrators
+- DevOps engineers
+- Security researchers
+- Beginners entering the cybersecurity field
 
-## :information_source: &nbsp;Contributing
+Whether you are just starting out or revising core concepts, you’ll find valuable resources here.
 
-If you find something which doesn't make sense, or something doesn't seem right, please make a pull request and please add valid and well-reasoned explanations about your changes or comments.
-
-A few simple rules for this project:
-
-- inviting and clear
-- not tiring
-- useful
-
-These below rules may be better:
-
-- easy to contribute to (Markdown + HTML ...)
-- easy to find (simple TOC, maybe it's worth extending them?)
-
-Url marked **\*** is temporary unavailable. Please don't delete it without confirming that it has permanently expired.
-
-Before adding a pull request, please see the **[contributing guidelines](.github/CONTRIBUTING.md)**. You should also remember about this:
-
-```diff
-+ This repository is not meant to contain everything but only good quality stuff.
-```
-
-All **suggestions/PR** are welcome!
-
-### Code Contributors
-
-This project exists thanks to all the people who contribute.
-
-<a href="https://github.com/trimstray/the-book-of-secret-knowledge/graphs/contributors"><img src="https://opencollective.com/the-book-of-secret-knowledge/contributors.svg?width=890&button=false"></a>
-
-### Financial Contributors
-
-<p align="left">
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/backers/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
-  </a>
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/sponsors/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
-  </a>
-</p>
-
-## :newspaper: &nbsp;RSS Feed & Updates
-
-GitHub exposes an [RSS/Atom](https://github.com/trimstray/the-book-of-secret-knowledge/commits.atom) feed of the commits, which may also be useful if you want to be kept informed about all changes.
-
-## :ballot_box_with_check: &nbsp;ToDo
-
-- [ ] Add new stuff...
-- [ ] Add useful shell functions
-- [ ] Add one-liners for collection tools (eg. CLI Tools)
-- [ ] Sort order in lists
-
-New items are also added on a regular basis.
-
-## :anger: &nbsp;Table of Contents
+---
 
 Only main chapters:
 
@@ -4440,3 +4386,45 @@ shell> GetASN 1.1.1.1
 shell> GetASN 0.0.0.0
 Unsuccessful ASN gathering.
 ```
+---
+## 🤝 Attribution & Open-Source Respect
+
+This repository is **inspired by and includes content from** the following open-source project:
+
+- **trimstray – The Book of Secret Knowledge**  
+  https://github.com/trimstray/the-book-of-secret-knowledge  
+  Licensed under the **MIT License**
+
+All credit for the original work belongs to the respective author(s).  
+Content is curated, reorganized, and extended **for learning purposes only**.
+
+---
+
+## 🤲 Contributing
+
+Contributions are welcome and appreciated.
+
+You can help by:
+- Adding high-quality resources
+- Fixing errors or broken links
+- Improving explanations
+- Organizing content better
+
+Basic rules:
+- Keep content clear and useful
+- Focus on quality, not quantity
+- Respect open-source licenses
+
+---
+
+## ⚖️ License
+
+This project follows the **MIT License**.  
+See the `LICENSE` file for full details.
+
+---
+
+## 🚀 Maintained By
+
+**iShowCybersecurity**  
+Cybersecurity Educator & Community Builder
